@@ -1,0 +1,116 @@
+{"CameraActionType":
+    [
+        {
+            "CameraAction":"GoogleLensUsage",
+            "CameraActionValue":"disable"
+        },
+        {
+            "CameraAction":"GoogleLens",
+            "CameraActionValue":"on"
+        },
+        {
+            "CameraAction":"QRCodeModeUsage",
+            "CameraActionValue":"do not change"
+        },
+        {
+            "CameraAction":"QRCodeMode",
+            "CameraActionValue":"on"
+        },
+        {
+            "CameraAction":"ThumbnailUsage",
+            "CameraActionValue":"enable"
+        },
+        {
+            "CameraAction":"ShutterSoundsUsage",
+            "CameraActionValue":"do not change"
+        },
+        {
+            "CameraAction":"ShutterSounds",
+            "CameraActionValue":"do not change"
+        },
+        {
+            "CameraAction":"LocationTagUsage",
+            "CameraActionValue":"do not change"
+        },
+        {
+            "CameraAction":"LocationTag",
+            "CameraActionValue":"on"
+        },
+        {
+            "CameraAction":"DLDUsage",
+            "CameraActionValue":"disable"
+        },
+        {
+            "CameraAction":"DLD",
+            "CameraActionValue":"do not change"
+        },
+        {
+            "CameraAction":"StoragePathUsage",
+            "CameraActionValue":"do not change"
+        },
+        {
+            "CameraAction":"StoragePath",
+            "CameraActionValue":"do not change"
+        },
+        {
+            "CameraAction":"Flash",
+            "CameraActionValue":"off"
+        },
+        {
+            "CameraAction":"SettingsUsage",
+            "CameraActionValue":"enable"
+        },
+        {
+            "CameraAction":"CameraSwitcherUsage",
+            "CameraActionValue":"enable"
+        },
+        {
+            "CameraAction":"PictureSizeUsage",
+            "CameraActionValue":"do not change"
+        },
+        {
+            "CameraAction":"PictureSize",
+            "CameraActionValue":"720p"
+        },
+        {
+            "CameraAction":"PictureQualityUsage",
+            "CameraActionValue":"do not change"
+        },
+        {
+            "CameraAction":"PictureQuality",
+            "CameraActionValue":"low"
+        },
+        {
+            "CameraAction":"MFNR",
+            "CameraActionValue":"do not change"
+        },
+        {
+            "CameraAction":"AutoHDR",
+            "CameraActionValue":"enable"
+        },
+        {
+            "CameraAction":"VideoQualityUsage",
+            "CameraActionValue":"do not change"
+        },
+        {
+            "CameraAction":"VideoQuality",
+            "CameraActionValue":"hd"
+        },
+        {
+            "CameraAction":"QuickSettingsUsage",
+            "CameraActionValue":"enable"
+        },
+        {
+            "CameraAction":"RestoreDefaultUsage",
+            "CameraActionValue":"disable"
+        },
+        {
+            "CameraAction":"WatermarkUsage",
+            "CameraActionValue":"disable"
+        },
+        {
+            "CameraAction":"Watermark",
+            "CameraActionValue":"off"
+        }
+    ]
+}
